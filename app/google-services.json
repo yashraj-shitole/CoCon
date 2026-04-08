@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "133536804112",
+    "project_id": "cocon-yashraj",
+    "storage_bucket": "cocon-yashraj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133536804112:android:0b9f43937fe911eb34c995",
+        "android_client_info": {
+          "package_name": "com.cocon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCkOyM1J6AnAQTT6RhdDqT0sOC_0LElDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
